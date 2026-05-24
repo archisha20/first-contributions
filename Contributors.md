@@ -18,6 +18,7 @@
 - [Josh Nolan](https://github.com/nolan-josh)
 - [Haarsh](https://github.com/haarshaacharya)
 - [Samprit](https://2025-portfolio-teal-three.vercel.app/)
+- Archisha Gupta
 - [Mostafa](https://github.com/Mostafa-Shariare)
 - [Aakriti Arya](https://aakriti-arya-portfolio.vercel.app)
 - [Anand Yadav](https://github.com/Anandyadav04)
